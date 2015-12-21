@@ -5,30 +5,6 @@
 - [How to use variables](https://github.com/maekawatoshiki/lit-x86/wiki/lit_variables)
 - [How to use 'require'](https://github.com/maekawatoshiki/lit-x86/wiki/lit_require)
 
-## The variables
-
-- The type has int, char, string.
-- Can use local var. and global var.
-
-```rb
-# local vars declare
-i = 10 # i is variable of int
-str:string = "hello" # str is var. of string
-ch:char = 'A' # ch is var. of char
-```
-- must declare gloval vars source code's first! and starts from $
-
-- global vars cannot assignment other than constant when **first declare**
-
-```rb
-# gloval vars declare
-$Global = 10 # Global is global var. Global has 10 of int
-$Hello:string = "Hello"
-# $var = func() <<< DO NOT
-local_var = func()
-# $late = 100 <<< DO NOT
-```
-
 ## puts & output & printf
 
 ### puts
