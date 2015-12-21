@@ -1,5 +1,10 @@
 # Lit reference
 
+## User Guide
+
+- [How to use variables](https://github.com/maekawatoshiki/lit-x86/wiki/lit_variables)
+- [How to use 'require'](https://github.com/maekawatoshiki/lit-x86/wiki/lit_require)
+
 ## The variables
 
 - The type has int, char, string.
