@@ -1,26 +1,64 @@
-# Variables
+# Syntax and Semantics
 
-- You can use variables on Lit.
-    - The type has int, char, string.
-    - can use local and global.
-
+## Comments
+- Comments start with # character
 ```rb
-# local vars declare
-i = 10 # i is variable of int
-str:string = "hello" # str is var. of string
-ch:char = 'A' # ch is var. of char
+# This is a comment.
+# Support only one line.
 ```
-- must declare gloval vars source code's first! and starts from $
-- but when use var., not need $
-- global vars cannot assignment other than constant when **first declare**
 
+## Types 
+
+### Bool
+
+- Bool has two values
 ```rb
-# gloval vars declare
-$Global = 10 # Global is global var. Global has 10 of int
-$Hello:string = "Hello"
-puts Global # => 10
-# $var = func() <<< DO NOT
-local_var = func()
-# $late = 100 <<< DO NOT
+true 
+false
 ```
+### Integers
+- There is only 32 bit singed type
+```rb
+314
+123456789
+```
+
+### String
+- A string literal starts with a double quote ( " ) and end in a double quote ( " )
+```rb
+"Hello world!"
+"\n" # new line
+"\t" # tab
+"\'" # single quote
+"\"" # double quote
+```
+
+### Array
+- An Array is created with only one type.
+- An Array cannot have **mixed types**.
+```rb
+[1, 2, 3] #OK
+["hello", "world!"] #OK
+[1, "hello"] NG
+```
+
+## Local variables
+- Local variables doesn't start with dollar sign ( $ )
+- They are declared when first assignment.
+- They are possible to specify types.
+```rb
+n = 10
+str = "hello"
+i:string = "hello" # specify
+ary = [1, 2]
+```
+
+## Global variables
+- Global variables start with dollar sign ( $ )
+- Under the circumstances, **Global variables are not possible to specofy types and support only Integer type**...
+```rb
+$g = 10
+$str = "hello" # impossible..
+```
+
 
