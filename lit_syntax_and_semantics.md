@@ -1,0 +1,64 @@
+# Syntax and Semantics
+
+## Comments
+- Comments start with # character
+```rb
+# This is a comment.
+# Support only one line.
+```
+
+## Types 
+
+### Bool
+
+- Bool has two values
+```rb
+true 
+false
+```
+### Integers
+- There is only 32 bit singed type
+```rb
+314
+123456789
+```
+
+### String
+- A string literal starts with a double quote ( " ) and end in a double quote ( " )
+```rb
+"Hello world!"
+"\n" # new line
+"\t" # tab
+"\'" # single quote
+"\"" # double quote
+```
+
+### Array
+- An Array is created with only one type.
+- An Array cannot have **mixed types**.
+```rb
+[1, 2, 3] #OK
+["hello", "world!"] #OK
+[1, "hello"] NG
+```
+
+## Local variables
+- Local variables doesn't start with dollar sign ( $ )
+- They are declared when first assignment.
+- They are possible to specify types.
+```rb
+n = 10
+str = "hello"
+i:string = "hello" # specify
+ary = [1, 2]
+```
+
+## Global variables
+- Global variables start with dollar sign ( $ )
+- Under the circumstances, **Global variables are not possible to specofy types and support only Integer type**...
+```rb
+$g = 10
+$str = "hello" # impossible..
+```
+
+
