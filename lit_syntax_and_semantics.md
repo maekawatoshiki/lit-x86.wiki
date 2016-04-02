@@ -55,7 +55,7 @@ ary = [1, 2]
 
 ## Global variables
 - Global variables start with dollar sign ( $ )
-- Under the circumstances, **Global variables are not possible to specofy types and support only Integer type**...
+- Under the circumstances, **Global variables are not possible to specify types and support only Integer type**...
 ```rb
 $g = 10
 $str = "hello" # impossible..
