@@ -39,7 +39,7 @@ false
 ```rb
 [1, 2, 3] #OK
 ["hello", "world!"] #OK
-[1, "hello"] NG
+[1, "hello"] # NG
 ```
 
 ## Local variables
