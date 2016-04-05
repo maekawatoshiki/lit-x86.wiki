@@ -77,6 +77,16 @@ end
 i # => 2 
 ``` 
 
+## While
+- While executes the body while the conditon is true.
+```rb
+i = 0
+while i < 10
+ puts i
+ i +=1
+end
+``` 
+
 
 
 
