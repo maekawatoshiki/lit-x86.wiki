@@ -64,7 +64,7 @@ $str = "hello" # impossible..
 # Control Syntax
 
 ## If
-- If evaluates the then branch if its condition is ```true```,  and evaluates the ```else``` or ```elsif``` branches.
+- ```if``` evaluates the then branch if its condition is ```true```,  and evaluates the ```else``` or ```elsif``` branches.
 ```rb
 i = 10
 if i < 5
@@ -78,7 +78,7 @@ i # => 2
 ``` 
 
 ## While
-- While executes the body while the conditon is true.
+- ```while``` executes the body while the conditon is true.
 ```rb
 i = 0
 while i < 10
@@ -86,6 +86,33 @@ while i < 10
  i +=1
 end
 ``` 
+
+## For
+- ```for``` executes the body.
+```rb
+# First syntax (like C)
+for i = 0, i < 10, i += 1
+ puts i
+end
+# Second syntax (like Ruby)
+for i in 0..9
+ puts i
+ # unnecessary increment
+end
+```
+
+### Break
+- ```break``` breaks out of the loop
+```rb
+i = 0
+while 1
+ if i >= 5
+  break
+ end
+ i +=1
+end
+```
+
 
 
 
