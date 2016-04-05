@@ -61,4 +61,22 @@ $g = 10
 $str = "hello" # impossible..
 ```
 
+# Control Syntax
+
+## If
+- If evaluates the then branch if its condition is ```true```,  and evaluates the ```else``` or ```elsif``` branches.
+```rb
+i = 10
+if i < 5
+  i = 0
+elsif i == 5
+  i = 1
+else
+  i = 2
+end
+i # => 2 
+``` 
+
+
+
 
