@@ -95,7 +95,7 @@ for i = 0, i < 10, i += 1
  puts i
 end
 # Second syntax (like Ruby)
-for i in 0..9
+for i in 0..9 # 0...10
  puts i
  # unnecessary increment
 end
