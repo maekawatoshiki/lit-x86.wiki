@@ -113,7 +113,38 @@ while 1
 end
 ```
 
+## Function
 
+- Follow this to define the functions
+```rb
+def f(x) # parentheses may not need
+	x + 1
+end
+def f x:string # support overload of function
+	puts x
+end
+def f:string # set return type
+	"hello"
+end	
+def add x:string y:string :string
+	x + y
+end
+puts add "hel", "lo" # => hello
+```
 
+## Standard Libraries
 
+### require
 
+- ``require`` includes the specified file
+
+```rb
+require "std" # includes all stdlibs
+require "Math" # library related to the Mathematics
+require "File"
+
+puts File::read "story.txt"
+puts Math::sqrt 9.0 # => 3
+puts length [1, 2, 3] # => 3
+puts length "hello" # => 5 
+```
